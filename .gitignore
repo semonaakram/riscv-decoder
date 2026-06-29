@@ -1,0 +1,11 @@
+build/
+bin/
+
+*.o
+*.d
+
+*.out
+*.exe
+
+*.swp
+*.tmp
